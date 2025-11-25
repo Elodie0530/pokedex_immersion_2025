@@ -12,11 +12,15 @@ const pokemonList = [
 ];
 
 function PokemonCard() {
-  const pokemon = pokemonList[0];
+  const pokemon = pokemonList[1];
 
   return (
     <figure>
-      <img src={pokemon.imgSrc} alt={pokemon.name} />
+      {pokemon.imgSrc != null ? (
+        <img src={pokemon.imgSrc} alt={pokemon.name} />
+      ) : (
+        <p>???</p>
+      )}
       <figcaption>{pokemon.name}</figcaption>
     </figure>
   );
